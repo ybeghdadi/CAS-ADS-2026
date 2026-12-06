@@ -52,9 +52,11 @@ then open `docs/_build/html/index.html`.
 ## Data policy
 
 The projects rely on commercially licensed market data (Kpler, S&P Global) accessed
-through my employer. None of it is stored here: no datasets, model outputs, executed
-notebooks, database connections or SQL queries. The `.gitignore` file enforces this, and
-each module README states which data it uses.
+through my employer. The raw data is not stored here: no datasets, model outputs,
+executed notebooks, database connections or SQL queries. The `.gitignore` file enforces
+this, and each module README states which data it uses. The only exception is the signed
+Conceptual Design Report in [M1](M1/README.md), published as submitted, which contains
+aggregated statistics and charts derived from this data.
 
 ## Copyright and usage
 
