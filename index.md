@@ -39,7 +39,7 @@ with an average error of about **0.43 percentage points** of basket share (R² �
 
 The data comes from licensed providers, so [Module 4](M4/) taught me to share the work
 responsibly: this site shows the method, the code and aggregated results, but no raw data.
-The code is documented on [Read the Docs](https://cas-ads-2026.readthedocs.io/).
+The code is documented on [Read the Docs](https://cas-ads-2026.readthedocs.io/en/latest/).
 
 ## What comes next
 
@@ -52,4 +52,4 @@ where it is likely to sail.
 ---
 
 *Repository: <https://github.com/ybeghdadi/CAS-ADS-2026> ·
-Code documentation: <https://cas-ads-2026.readthedocs.io/>*
+Code documentation: <https://cas-ads-2026.readthedocs.io/en/latest/>*

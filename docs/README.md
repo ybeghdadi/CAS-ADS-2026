@@ -1,7 +1,7 @@
 # docs
 
 Sphinx sources of the code reference for module 3, published at
-<https://cas-ads-2026.readthedocs.io/>.
+<https://cas-ads-2026.readthedocs.io/en/latest/>.
 
 | File | Role |
 |---|---|

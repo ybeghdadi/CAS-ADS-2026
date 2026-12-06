@@ -10,7 +10,7 @@ month?
 |---|---|
 | **Author** | Yassin Beghdadi |
 | **Project website** | <https://ybeghdadi.github.io/CAS-ADS-2026/> |
-| **Module 3 code reference (Read the Docs)** | <https://cas-ads-2026.readthedocs.io/> |
+| **Module 3 code reference (Read the Docs)** | <https://cas-ads-2026.readthedocs.io/en/latest/> |
 
 ## Programme overview
 
