@@ -1,0 +1,12 @@
+title: CAS Applied Data Science 2026
+description: Material, exercises and projects from the CAS in Applied Data Science
+theme: jekyll-theme-cayman
+lang: en
+
+# Do not publish the Sphinx sources or the code in the Jekyll site
+exclude:
+  - docs/
+  - "**/src/"
+  - "*.py"
+  - .readthedocs.yaml
+  - LICENSE
