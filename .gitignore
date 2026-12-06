@@ -1,0 +1,45 @@
+# ---------------------------------------------------------------
+# Confidentiality: never publish data or credentials
+# ---------------------------------------------------------------
+# Extraction modules and database connections
+Conn*.py
+Config.py
+extract_*.py
+.env
+*.env
+secrets*
+credentials*
+
+# Data and model outputs
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.pkl
+*.db
+*_outputs/
+data/
+
+# Executed notebooks (outputs may contain data)
+*.ipynb
+.ipynb_checkpoints/
+
+# Working documents
+*.docx
+*.pdf
+
+# ---------------------------------------------------------------
+# Python and tools
+# ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.vscode/
+
+# Documentation builds
+docs/_build/
+docs/api/
+_site/
+.jekyll-cache/
