@@ -24,7 +24,8 @@ alternative destinations.
 
 Monthly data from March 2017 onward (January and February 2017 are excluded because
 coverage is incomplete), from commercially licensed providers (Kpler crude flows,
-S&P Global market data). **The data is not published.**
+S&P Global market data). **The raw data is not published.** The full report in this
+folder contains aggregated statistics and charts derived from it.
 
 Three groups of variables:
 
