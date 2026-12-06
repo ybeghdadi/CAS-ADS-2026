@@ -120,33 +120,6 @@ variables, which are identical across categories).
   R² alone is therefore not proof of a useful model. The value must be measured against
   this simple baseline.
 
-## Presentation
-
-The module was presented as a live Jupyter notebook. The notebook is not included in
-the repository because its outputs contain data tables and charts built on licensed
-data. It covered:
-
-1. **Context and objective**: predicting next month's share of each Region × Quality
-   category (68 categories, about 55% of category-months with zero imports).
-2. **Data preparation**: balanced monthly panel. A missing import is a valid zero,
-   whereas an unknown supply value stays missing and is imputed inside each training
-   window only.
-3. **Forecasting design**: global supervised time-series regression,
-
-   ŷ(i, t) = f( y(i, t−1), …, y(i, t−12), X(i, t) )
-
-   with one model shared by all categories and an expanding-window backtest (fit on
-   months strictly before t, predict t, move forward). No random train/test split,
-   which would leak future information.
-4. **Why sktime**: `make_reduction` turns a tabular regressor (Random Forest, XGBoost)
-   into a forecaster by building the 12 lags and managing the forecast horizon and the
-   multiple series.
-5. **Random Forest vs XGBoost**: bagging of independent trees (400 trees, depth 10)
-   versus sequential gradient boosting (300 trees, depth 3, learning rate 0.1).
-6. **Live demo**: fitting the Random Forest and XGBoost on the last available month and
-   comparing their forecasts with ARIMAX.
-7. **Results, feature importance and conclusion**, summarised above.
-
 ## Conclusions and next steps
 
 - **Established**: a working, chronologically valid forecasting pipeline. Random Forest
