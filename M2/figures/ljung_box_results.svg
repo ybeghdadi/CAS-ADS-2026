@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" font-family="Arial, Helvetica, sans-serif">
+  <rect width="640" height="360" fill="#ffffff"/>
+  <text x="320" y="24" text-anchor="middle" font-size="16" font-weight="bold" fill="#222">Ljung–Box test: series with significant autocorrelation</text>
+  <text x="320" y="44" text-anchor="middle" font-size="12" fill="#555">68 Region × Crude quality series, α = 0.05</text>
+  <!-- grid and axis -->
+  <g stroke="#e0e0e0" stroke-width="1">
+    <line x1="70" y1="280" x2="570" y2="280"/>
+    <line x1="70" y1="232" x2="570" y2="232"/>
+    <line x1="70" y1="184" x2="570" y2="184"/>
+    <line x1="70" y1="136" x2="570" y2="136"/>
+    <line x1="70" y1="88" x2="570" y2="88"/>
+    <line x1="70" y1="40" x2="570" y2="40"/>
+  </g>
+  <line x1="70" y1="40" x2="70" y2="280" stroke="#888"/>
+  <line x1="70" y1="280" x2="570" y2="280" stroke="#888"/>
+  <g font-size="11" fill="#555" text-anchor="end">
+    <text x="62" y="284">0%</text>
+    <text x="62" y="236">20%</text>
+    <text x="62" y="188">40%</text>
+    <text x="62" y="140">60%</text>
+    <text x="62" y="92">80%</text>
+    <text x="62" y="44">100%</text>
+  </g>
+  <!-- bars: share of significant series per lag -->
+  <g fill="#2a6f97">
+    <rect x="86.7" y="93" width="50" height="187"/>
+    <rect x="170" y="93" width="50" height="187"/>
+    <rect x="253.3" y="93" width="50" height="187"/>
+    <rect x="336.7" y="93" width="50" height="187"/>
+    <rect x="420" y="117.8" width="50" height="162.2"/>
+    <rect x="503.3" y="128.3" width="50" height="151.7"/>
+  </g>
+  <g font-size="11" fill="#222" text-anchor="middle">
+    <text x="111.7" y="87">53/68</text>
+    <text x="195" y="87">53/68</text>
+    <text x="278.3" y="87">53/68</text>
+    <text x="361.7" y="87">53/68</text>
+    <text x="445" y="111.8">46/68</text>
+    <text x="528.3" y="122.3">43/68</text>
+  </g>
+  <g font-size="12" fill="#333" text-anchor="middle">
+    <text x="111.7" y="298">1</text>
+    <text x="195" y="298">3</text>
+    <text x="278.3" y="298">6</text>
+    <text x="361.7" y="298">12</text>
+    <text x="445" y="298">24</text>
+    <text x="528.3" y="298">60</text>
+  </g>
+  <text x="320" y="322" text-anchor="middle" font-size="12" fill="#333">Lag (months)</text>
+  <text x="20" y="160" text-anchor="middle" font-size="12" fill="#333" transform="rotate(-90 20 160)">Share of series rejecting H0</text>
+  <text x="320" y="348" text-anchor="middle" font-size="10" fill="#777">Test results only, no underlying data values.</text>
+</svg>
