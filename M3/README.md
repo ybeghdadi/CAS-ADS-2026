@@ -71,12 +71,6 @@ averaged over all Region × Quality categories.
 | **Random Forest** | **0.31** | **0.43** | **0.71** | 1.21 | **0.973** | 0.911 |
 | XGBoost | 0.32 | 0.44 | 0.74 | **1.20** | 0.971 | **0.911** |
 | ROCKET | 0.72 | 0.77 | 1.49 | 1.63 | 0.881 | 0.836 |
-| *Naive M−1 benchmark* | – | *0.45* | – | *1.33* | – | *0.891* |
-
-The naive benchmark simply repeats last month's basket. It was computed in the
-presentation notebook on test months up to September 2026. The model scripts run up to
-the last available month, so the comparison is indicative rather than strictly
-like-for-like.
 
 | ARIMAX | Random Forest |
 |---|---|
@@ -114,78 +108,6 @@ variables, which are identical across categories).
 - The models also use the last 12 months of shares as inputs, which captures the
   persistence found in module 2. Freight, refinery margins and forward prices are
   natural next candidate features.
-- **The basket is very persistent**: repeating last month's basket already gives a test
-  MAE of about 0.45 pp. The machine-learning models improve mainly on large errors
-  (RMSE 1.21 vs 1.33, R² 0.91 vs 0.89) and only marginally on the average error. A high
-  R² alone is therefore not proof of a useful model. The value must be measured against
-  this simple baseline.
-
-## Conclusions and next steps
-
-- **Established**: a working, chronologically valid forecasting pipeline. Random Forest
-  is the best model by a small margin, and regional supply is the most informative
-  exogenous variable.
-- **To verify**:
-  - whether the models improve materially on the naive M−1 benchmark over exactly the
-    same test months;
-  - whether supply and market variables add value beyond the 12 past shares (an
-    ablation comparing history only, history + supply, history + market and the full
-    model is prepared in the notebook);
-  - whether M−1 data is published early enough for an operational forecast.
-- **Limitations**:
-  - many zero-share observations and volatile small categories;
-  - correlated features;
-  - spot rather than forward prices;
-  - no causal identification.
-
-## Installation and usage
-
-```bash
-pip install -r requirements.txt
-cd src
-python RandomForest_model.py
-```
-
-Each script writes its predictions, metrics and a chart to an `*_outputs/` folder
-(excluded from Git).
-
-## Folder structure
-
-```text
-M3/
-├── src/
-│   ├── prepare_data.py                     <- builds the monthly Region × Quality panel
-│   ├── ARIMAX_test.py                      <- ARIMAX per category
-│   ├── RandomForest_model.py               <- global Random Forest
-│   ├── RandomForest_Feature_Importance.py  <- permutation feature importance
-│   ├── XGBoost_model.py                    <- global XGBoost
-│   ├── ROCKET_forecast.py                  <- ROCKET time series regression
-│   └── README.md                           <- description of each script
-├── figures/                                <- result charts (model errors, feature importance)
-├── requirements.txt
-└── README.md
-```
-
-## Code documentation
-
-Function documentation is generated automatically by
-[Sphinx](https://www.sphinx-doc.org/) from the NumPy-style docstrings and published on
-**[Read the Docs](https://cas-ads-2026.readthedocs.io/)**. The Sphinx sources are in the
-[`docs/`](../docs) folder at the root of the repository.
-
-The documentation uses [sphinx-autoapi](https://sphinx-autoapi.readthedocs.io/), which
-reads the docstrings directly from the source code without importing the modules.
-Neither the data, nor the private extraction modules, nor the modelling dependencies
-are needed to build it.
-
-Build it locally (Python 3.10 or later), from the root of the repository:
-
-```bash
-pip install -r docs/requirements.txt
-sphinx-build -b html docs docs/_build/html
-```
-
-Then open `docs/_build/html/index.html` in a browser.
 
 ## Data sources
 
