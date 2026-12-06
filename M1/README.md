@@ -95,5 +95,4 @@ Result: one-month-ahead basket forecast
 | File / folder | Description |
 |---|---|
 | `README.md` | This summary of the Conceptual Design Report |
-
-The full report is not included because it contains charts built on licensed data.
+| `CDR-CAS-ADS-M1-Yassin Beghdadi.pdf` | Full Conceptual Design Report (signed) |
