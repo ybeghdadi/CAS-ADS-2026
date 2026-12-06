@@ -64,7 +64,3 @@ This repository is shared for **educational purposes only**, as CAS coursework a
 assessment by the course instructors. Its content may **not be copied, reused,
 modified or distributed**, in whole or in part, without my prior written permission.
 See [LICENSE](LICENSE).
-
-## Contact
-
-Comments and suggestions are welcome through the repository's *Issues* tab.
