@@ -1,4 +1,4 @@
-# Applied Data Science Portfolio – Yassin Beghdadi
+# Applied Data Science – Yassin Beghdadi
 
 My personal workspace for the **CAS in Applied Data Science** (University of Bern,
 2026). It brings together the deliverables I produce throughout the programme, from the
