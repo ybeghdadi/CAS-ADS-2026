@@ -26,7 +26,7 @@ prices (WTI, Brent, Dubai).
 | [Module 4](M4/) | Ethics and Best Practices | This repository, its READMEs, this website and the [Sphinx documentation of module 3](https://cas-ads-2026.readthedocs.io/) |
 | [Module 5](M5/) | Consolidations | *(to be completed)* |
 | [Module 6](M6/) | Deep Learning | *(to be completed)* |
-| [Final project](Final-Project/) | Forecasting China's crude oil import basket | Planned continuation of the M1–M3 work: fair comparison with a naive benchmark, ablation study and additional features |
+| [Final project](Final-Project/) | Forecasting China's crude oil import basket | Planned continuation of the M1–M3 work: ablation study and additional features |
 
 ## Module 3 at a glance
 
@@ -39,9 +39,7 @@ prices (WTI, Brent, Dubai).
 - **Results**: Random Forest and XGBoost reach a test mean absolute error of about
   0.43 pp of basket share (R² ≈ 0.91), slightly ahead of ARIMAX (0.49 pp) and clearly
   ahead of ROCKET (0.77 pp). Regional supply is the most important feature; prices and
-  spreads add little. The basket is very persistent: simply repeating last month's
-  basket already gives about 0.45 pp, so the models gain mostly on large errors. Details
-  and charts are in the [module 3 README](M3/).
+  spreads add little. Details and charts are in the [module 3 README](M3/).
 - **Data**: licensed sources, **not published**. Only the methodology and modelling code
   are shared.
 

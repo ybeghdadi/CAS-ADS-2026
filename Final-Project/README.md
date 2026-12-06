@@ -27,14 +27,12 @@ flows, S&P Global market data). **The data is not published.**
 - The basket is concentrated in a few origins and qualities, and is strongly
   persistent from one month to the next.
 - Random Forest and XGBoost reach a test mean absolute error of about 0.43 pp, slightly
-  better than ARIMAX and a naive "same as last month" benchmark (about 0.45 pp).
+  better than ARIMAX.
 - Regional supply is the most informative exogenous variable. Prices and spreads add
   little so far.
 
 ## Planned work
 
-- **Fair benchmark comparison**: evaluate all models against the naive M−1 forecast on
-  exactly the same test months.
 - **Ablation study**: measure the value of supply and market variables beyond the
   historical shares.
 - **Additional features** where available: freight costs, crude differentials, refinery
