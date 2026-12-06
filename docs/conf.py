@@ -18,7 +18,7 @@ autoapi_type = "python"
 autoapi_dirs = ["../M3/src"]
 autoapi_root = "api"
 autoapi_add_toctree_entry = False
-autoapi_options = ["members", "show-module-summary"]
+autoapi_options = ["members", "undoc-members", "show-module-summary"]
 autoapi_keep_files = False
 
 source_suffix = {".rst": "restructuredtext", ".md": "markdown"}
