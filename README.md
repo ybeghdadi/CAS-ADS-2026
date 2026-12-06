@@ -22,7 +22,7 @@ month?
 | [M4](M4/README.md) | Ethics and Best Practices | Published this repository with READMEs, a GitHub Pages site and Sphinx documentation | Repository link on ILIAS | Oct–Nov 2026 |
 | [M5](M5/README.md) | Consolidations | – | – | Dec 2026 |
 | [M6](M6/README.md) | Deep Learning | – | – | pending |
-| [Final-Project](Final-Project/README.md) | Final project | Planned continuation of the Conceptual Design Report project: fair benchmark comparison, ablation study, additional features | Final project report | pending |
+| [Final-Project](Final-Project/README.md) | Final project | Planned continuation of the Conceptual Design Report project: ablation study, additional features | Final project report | pending |
 
 ## Folder layout
 
