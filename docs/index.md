@@ -11,5 +11,12 @@ forecasting China's crude oil import basket.
 :caption: Contents
 
 module3
-api/index
+```
+
+```{toctree}
+:maxdepth: 1
+:caption: Code reference
+:glob:
+
+api/*/index
 ```
